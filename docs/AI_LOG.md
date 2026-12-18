@@ -16,6 +16,7 @@ Section 14 of the brief requires the README to declare which AI tools I used, wh
 |---|---|---|---|---|---|
 | 1 | 2026-12-18 | Claude Code | Moved the brief into `docs/`, created the evidence-document template and this log, summarised the brief's requirements. | Kept the template structure. The explanations, screenshots and reflection will be my own. | None |
 | 2 | 2026-12-18 | Claude Code | Ran `git init`, wrote `.gitignore` and a README skeleton, created a private session log, explained how to scaffold Vite. | Ran the scaffold myself. Chose the repo name and folder layout. | None |
+| 3 | 2026-12-19 | Claude Code | Installed React Router, Zustand, Vitest, jsdom and Testing Library, and committed `package.json` and `package-lock.json`. | Chose which libraries to use. | None |
 
 ## README declaration (draft)
 
